@@ -8,3 +8,6 @@ Objectives
 - Simulate the movement of the hip and knee joints.
 - Observe how joint movement affects the position of the foot.
 - Apply robotics concepts, including kinematics and joint motion, to a practical simulation.
+<img width="1258" height="898" alt="image" src="https://github.com/user-attachments/assets/b81deee4-c5f4-4ae0-a8fc-f30169b5878e" />
+<img width="1377" height="896" alt="image" src="https://github.com/user-attachments/assets/c2e5ae07-ead4-452a-a95e-cc38034565a4" />
+<img width="1648" height="772" alt="image" src="https://github.com/user-attachments/assets/5b435035-40aa-496c-b6bf-d7f4156f5d6d" />
