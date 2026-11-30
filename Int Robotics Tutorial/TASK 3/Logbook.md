@@ -18,5 +18,12 @@
 - The chess pieces have been modeled, but their diameters vary considerably relative to their height.
 - Find a visually appealing design that maintains a consistent cross-section of at least **X mm**, avoids excessive height, and does not interfere with the gripper.
 
-- ## Project Log — November 29
-- 
+## Project Log — November 29
+
+### Robot controller migration
+- The entire code main.prg, points, and local coordinates has been migrated to RC +5.0, but it is uncertain if it will work properly using the real robot.
+
+### Board changes and gripper adjustments
+-A prefabricated chess board was adquired to save time in 3d printing, it contains a magnetized surface that combined with the magnets on the base of the pieces allows more precision in each position 
+  its measurements are, 21 x 21 cm, with an approx. of 26.25 mm per block, giving space to the arm to move precisely. 
+-To ensure a smooth grip of each piece, considering that each has a diferent base diameter. the base of the pieces will be modified and a gripper capable of attach them from there with an approximation of a diameter of 10mm per piece.
