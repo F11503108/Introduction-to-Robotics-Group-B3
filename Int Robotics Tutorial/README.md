@@ -1,5 +1,5 @@
 ## Project Status / Int Robotics Tutorial
 
-- **Task 1 (~80% complete):** Core work is nearly finished; final code upload and force calibration remain.
-- **Task 2 (In progress):** Actively under development, pending Task 1 calibration data to improve accuracy.
-- **Task 3 (Simulation complete / Hardware testing pending):** Theoretical work is done and runs smoothly in simulation; testing physical actuators and real hardware connections is still needed.
+- **Task 1 (complete):** Core work is finished; final code upload and force calibration remain.
+- **Task 2 (complete):** It depends on task1 calibration.
+- **Task 3 (Hardware tested):** Theoretical work is done and runs smoothly in simulation; tested with the real enviroment but still without the gripper.
