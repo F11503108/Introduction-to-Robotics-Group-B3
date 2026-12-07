@@ -21,3 +21,8 @@ Download [Robotic_Dog_4Leg.slx](./Int%20Robotics%20Theory/Robotic_Dog_4Leg.slx) 
 <img width="1258" height="898" alt="image" src="https://github.com/user-attachments/assets/b81deee4-c5f4-4ae0-a8fc-f30169b5878e" />
 <img width="1377" height="896" alt="image" src="https://github.com/user-attachments/assets/c2e5ae07-ead4-452a-a95e-cc38034565a4" />
 <img width="1648" height="772" alt="image" src="https://github.com/user-attachments/assets/5b435035-40aa-496c-b6bf-d7f4156f5d6d" />
+## Four-Leg Prototype
+<img width="1633" height="842" alt="image" src="https://github.com/user-attachments/assets/a91a59d1-dca1-45bb-acba-799e1312888d" />
+<img width="1206" height="882" alt="image" src="https://github.com/user-attachments/assets/06fb61b6-8b39-41d2-9cfd-f7daf7864c3a" />
+<img width="1347" height="882" alt="image" src="https://github.com/user-attachments/assets/a9139229-7077-4635-9fa2-59cc38e90c76" />
+
