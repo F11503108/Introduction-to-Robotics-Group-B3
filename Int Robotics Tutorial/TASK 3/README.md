@@ -39,3 +39,4 @@
 * **Piece Adjustments:** Widen the base of the pawns, as they are currently too small for the gripper to hold properly.
 
 ### Status Notes
+* **Chessboard:** Sustained physical damage, though it remains fully functional for system operation and testing.
