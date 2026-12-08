@@ -27,3 +27,15 @@
 - A prefabricated chess board was adquired to save time in 3d printing, it contains a magnetized surface that combined with the magnets on the base of the pieces allows more precision in each position 
   its measurements are, 21 x 21 cm, with an approx. of 26.25 mm per block, giving space to the arm to move precisely. 
 - To ensure a smooth grip of each piece, considering that each has a diferent base diameter. the base of the pieces will be modified and a gripper capable of attach them from there with an approximation of a diameter of 10mm per piece.
+
+## Project Log — December 8
+
+### Completed
+* **Software Migration:** The project was successfully migrated from **EPSON RC+ 7.0** to **EPSON RC+ 5.0**, maintaining full functionality without requiring changes to the TCP/IP port configurations.
+* **Hardware / Gripper:** The custom gripper jaws were 3D-printed and successfully installed on the pneumatic gripper.
+
+### Pending / Next Steps
+* **Gripping Tests:** Evaluate and calibrate the gripping force with the assembly mounted on the robotic arm.
+* **Piece Adjustments:** Widen the base of the pawns, as they are currently too small for the gripper to hold properly.
+
+### Status Notes
