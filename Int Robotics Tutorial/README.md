@@ -177,7 +177,7 @@ Introduction-to-Robotics-Group-B3/Int-Robotics-Tutorial
 ## 🎥 Demos
 
 <!-- Upload photos or GIFs to /docs, then uncomment: -->
-<!-- ![Task 1](./docs/task1.gif) -->
+!-- ![Task 1](.Int Robotics Tutorial/docs/gif TASK1.mp4) -->
 <!-- ![Task 2](./docs/task2.gif) -->
 <!-- ![Task 3](./docs/task3.gif) -->
 
