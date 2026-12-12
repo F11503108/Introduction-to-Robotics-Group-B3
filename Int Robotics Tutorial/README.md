@@ -69,7 +69,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`Int Robotics Tutorial/TASK 1`](./Int%20Robotics%20Tutorial/TASK%201) |
+| 📂 Folder | [`TASK 1`](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/tree/main/Int%20Robotics%20Tutorial/TASK%201) |
 | 🧩 Pieces | 3 tokens + 3 blocks |
 | 🎯 Key skill | Alignment correction before placing |
 | 💻 Language | SPEL+ |
@@ -87,7 +87,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`Int Robotics Tutorial/TASK 2`](./Int%20Robotics%20Tutorial/TASK%202) |
+| 📂 Folder | [`TASK 2`]([./Int%20Robotics%20Tutorial/TASK%202](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/tree/main/Int%20Robotics%20Tutorial/TASK%202)) |
 | 🧩 Pieces | 10 tokens + 10 blocks |
 | 🎯 Key skill | Repeating a pattern while the tower gets taller |
 | 💻 Language | SPEL+ |
@@ -105,7 +105,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`Int Robotics Tutorial/TASK 3`](./Int%20Robotics%20Tutorial/TASK%203) |
+| 📂 Folder | [`TASK 3`]([./Int%20Robotics%20Tutorial/TASK%203](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/tree/main/Int%20Robotics%20Tutorial/TASK%203)) |
 | 🧩 Extra parts | 3D-printed gripper adapter, chess board and pieces |
 | 🎯 Key skill | Connecting a robot, a Python script and an HMI |
 | 💻 Languages | SPEL+ and Python |
