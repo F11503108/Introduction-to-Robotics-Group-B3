@@ -180,7 +180,7 @@ Introduction-to-Robotics-Group-B3/Int-Robotics-Tutorial
 ![Task 1 demo](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/blob/main/Int%20Robotics%20Tutorial/docs/gif-TASK1.gif)
 
 ### Task 2: Stacking
-![Task 2 demo](./Int%20Robotics%20Tutorial/docs/gif-TASK2.gif)
+![Task 2 demo](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/blob/main/Int%20Robotics%20Tutorial/docs/gif%20task%202.gif)
 
 ### Task 3: Chess Robot
 ![Task 3 demo](./Int%20Robotics%20Tutorial/docs/gif-TASK3.gif)
