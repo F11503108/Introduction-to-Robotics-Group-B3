@@ -177,7 +177,7 @@ Introduction-to-Robotics-Group-B3/Int-Robotics-Tutorial
 ## 🎥 Demos
 
 ### Task 1: Pick and Place
-![Task 1 demo](./Int%20Robotics%20Tutorial/docs/gif-TASK1.gif)
+![Task 1 demo](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/blob/main/Int%20Robotics%20Tutorial/docs/gif-TASK1.gif)
 
 ### Task 2: Stacking
 ![Task 2 demo](./Int%20Robotics%20Tutorial/docs/gif-TASK2.gif)
