@@ -124,7 +124,7 @@ Click a project to expand it 👇
 ## 🚀 Getting Started
 
 
-### 2. What you need
+### 1. Tools implemented
 
 <details>
 <summary> Click to see the requirements</summary>
@@ -135,16 +135,21 @@ Click a project to expand it 👇
 - Epson C3-A600S robot with RC180 controller
 - For Task 3 only:
   - Python 3.x
-  - Stockfish chess engine
-  - Python libraries:
+  - Stockfish chess engine (separate download):
+    - Download it from https://stockfishchess.org/download/ (choose the version for your OS and CPU)
+    - Place the executable (`stockfish.exe` on Windows) in the same folder as the Python script, or change the path in the code:
+      ```python
+      RUTA_STOCKFISH = r"stockfish.exe"
+      ```
+  - Python library (python-chess):
     ```bash
-    pip install -r requirements.txt
+    pip install chess
     ```
   - Weintek HMI with the project file loaded
 
 </details>
 
-### 3. Open a project and follow its steps 🎉
+### 2. Open a project and follow the instructions
 
 ---
 
