@@ -176,10 +176,14 @@ Introduction-to-Robotics-Group-B3/Int-Robotics-Tutorial
 
 ## 🎥 Demos
 
-<!-- Upload photos or GIFs to /docs, then uncomment: -->
-!-- ![Task 1](.Int Robotics Tutorial/docs/gif TASK1.mp4) -->
-<!-- ![Task 2](./docs/task2.gif) -->
-<!-- ![Task 3](./docs/task3.gif) -->
+### Task 1: Pick and Place
+![Task 1 demo](./Int%20Robotics%20Tutorial/docs/gif-TASK1.gif)
+
+### Task 2: Stacking
+![Task 2 demo](./Int%20Robotics%20Tutorial/docs/gif-TASK2.gif)
+
+### Task 3: Chess Robot
+![Task 3 demo](./Int%20Robotics%20Tutorial/docs/gif-TASK3.gif)
 
 ---
 
