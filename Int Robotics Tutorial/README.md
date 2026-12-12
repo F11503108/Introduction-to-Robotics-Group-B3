@@ -87,7 +87,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`TASK 2`]([./Int%20Robotics%20Tutorial/TASK%202](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/tree/main/Int%20Robotics%20Tutorial/TASK%202)) |
+| 📂 Folder | [`TASK 2`](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/tree/main/Int%20Robotics%20Tutorial/TASK%202) |
 | 🧩 Pieces | 10 tokens + 10 blocks |
 | 🎯 Key skill | Repeating a pattern while the tower gets taller |
 | 💻 Language | SPEL+ |
