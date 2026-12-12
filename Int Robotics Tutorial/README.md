@@ -69,7 +69,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`/TASK-1-`](./TASK-1) |
+| 📂 Folder | [`Int Robotics Tutorial/TASK 1`](./Int%20Robotics%20Tutorial/TASK%201) |
 | 🧩 Pieces | 3 tokens + 3 blocks |
 | 🎯 Key skill | Alignment correction before placing |
 | 💻 Language | SPEL+ |
@@ -87,7 +87,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`/TASK-2`](./TASK-2) |
+| 📂 Folder | [`Int Robotics Tutorial/TASK 2`](./Int%20Robotics%20Tutorial/TASK%202) |
 | 🧩 Pieces | 10 tokens + 10 blocks |
 | 🎯 Key skill | Repeating a pattern while the tower gets taller |
 | 💻 Language | SPEL+ |
@@ -105,7 +105,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`/TASK-3`](./TASK-3) |
+| 📂 Folder | [`Int Robotics Tutorial/TASK 3`](./Int%20Robotics%20Tutorial/TASK%203) |
 | 🧩 Extra parts | 3D-printed gripper adapter, chess board and pieces |
 | 🎯 Key skill | Connecting a robot, a Python script and an HMI |
 | 💻 Languages | SPEL+ and Python |
