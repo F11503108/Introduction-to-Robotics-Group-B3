@@ -105,7 +105,7 @@ Click a project to expand it 👇
 
 | Item | Details |
 |------|---------|
-| 📂 Folder | [`TASK 3`]([./Int%20Robotics%20Tutorial/TASK%203](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/tree/main/Int%20Robotics%20Tutorial/TASK%203)) |
+| 📂 Folder | [`TASK 3`](https://github.com/F11503108/Introduction-to-Robotics-Group-B3/tree/main/Int%20Robotics%20Tutorial/TASK%203) |
 | 🧩 Extra parts | 3D-printed gripper adapter, chess board and pieces |
 | 🎯 Key skill | Connecting a robot, a Python script and an HMI |
 | 💻 Languages | SPEL+ and Python |
