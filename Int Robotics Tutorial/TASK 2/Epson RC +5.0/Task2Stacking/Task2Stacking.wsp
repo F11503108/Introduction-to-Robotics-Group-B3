@@ -1,0 +1,114 @@
+ENVT0100,LM:2026/12/13 08:17:30:794,DS:0000001436,CS:30513,MA:2C-F0-5D-B1-A3-92,EI:           
+sActiveChild="Command"
+bMdiMaximized=False
+ProgramFile1 {
+	sName="Main.prg"
+	bOpened=True
+	nWinState=1
+	Window {
+		nLeft=-2
+		nTop=-3
+		nWidth=846
+		nHeight=564
+	}
+}
+ProgramFile2 {
+	sName="TCPIPdemo.prg"
+	bOpened=False
+	nWinState=0
+	Window {
+		nLeft=811
+		nTop=2
+		nWidth=954
+		nHeight=728
+	}
+}
+nIncludeFileCount=0
+nPointFileCount=1
+PointFile1 {
+	sName="Points.pts"
+	bOpened=False
+	nWinState=0
+	Window {
+		nLeft=29
+		nTop=24
+		nWidth=929
+		nHeight=627
+	}
+}
+sActiveWindow="main.prg"
+CmdWindow {
+	bOpened=True
+	Window {
+		nLeft=-1
+		nTop=6
+		nWidth=531
+		nHeight=477
+	}
+	nWinState=1
+}
+RunWindow {
+	bOpened=False
+	Window {
+		nLeft=1
+		nTop=22
+		nWidth=541
+		nHeight=488
+	}
+}
+IOLabelEditor {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=0
+		nHeight=0
+	}
+	nWinState=0
+}
+IOMonitor {
+	bOpened=False
+	Window {
+		nLeft=767
+		nTop=257
+		nWidth=521
+		nHeight=481
+	}
+}
+TaskMgr {
+	bOpened=False
+	Window {
+		nLeft=485
+		nTop=248
+		nWidth=457
+		nHeight=274
+	}
+}
+Macros {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=0
+		nHeight=0
+	}
+}
+RobotMgr {
+	bOpened=False
+	Window {
+		nLeft=3
+		nTop=68
+		nWidth=751
+		nHeight=486
+	}
+}
+UserErrorEditor {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=0
+		nHeight=0
+	}
+	nWinState=0
+}
