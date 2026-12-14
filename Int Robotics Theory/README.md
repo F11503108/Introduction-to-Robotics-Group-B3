@@ -79,3 +79,4 @@ We began with a single articulated leg to study how joint motion affects foot po
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a9139229-7077-4635-9fa2-59cc38e90c76" width="70%" alt="Four-leg model, view 3">
 </p>
+ https://github.com/user-attachments/assets/9da6f95f-bbbc-48bf-84eb-fc32fa6e6b56
