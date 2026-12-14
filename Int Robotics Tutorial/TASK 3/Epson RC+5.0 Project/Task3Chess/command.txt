@@ -1,0 +1,31 @@
+> go A1 +z(50)
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+!!Error: 4007, Coordinates conversion error. The end/mid point is out of the motion area. Jogging to the out of the motion area.
+> go A8 +z(50)
+> 
+> 
+> 
+> go H1 +z(0)
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> go A1 +z(0)
+> 
+> 
+> 
+> 
+> 
+> 
+> 
