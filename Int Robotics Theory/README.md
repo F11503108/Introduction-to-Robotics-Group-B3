@@ -17,6 +17,13 @@ Each leg consists of rigid links connected by joints, with a spherical foot. The
 
 Download [Robotic_Dog_4Leg.slx](./Int%20Robotics%20Theory/Robotic_Dog_4Leg.slx) and open it in MATLAB with Simulink, Simscape, and Simscape Multibody installed. Click **Run** to view the leg motion in 3D. Open the contact Scope to see when the monitored foot touches the ground.
 
+## Current Progress
+
+The quadruped model runs in Simscape Multibody with four articulated legs and a fixed body. The legs are driven by prescribed joint trajectories. A phase offset between the two diagonal pairs produces staggered leg motion, visible in the 3D simulation.
+The contact Scope for the original leg shows foot–ground contact from approximately 4.8 to 6.8 seconds in the recorded run. The next step is to compare the contact signals from `PATA` and `PATA1` to check whether their ground-contact intervals alternate.
+
+**Simulation model:** [Robotic_Dog_4Leg.slx](./Int%20Robotics%20Theory/Robotic_Dog_4Leg.slx)
+
 ## Single-Leg Prototype
 <img width="1258" height="898" alt="image" src="https://github.com/user-attachments/assets/b81deee4-c5f4-4ae0-a8fc-f30169b5878e" />
 <img width="1377" height="896" alt="image" src="https://github.com/user-attachments/assets/c2e5ae07-ead4-452a-a95e-cc38034565a4" />
