@@ -1,1 +1,1 @@
-En la misma carpeta del servidor hay que poner el ejecutable de "STOCKFISH"
+In the same folder as the python script must be the executable "STOCKFISH"
