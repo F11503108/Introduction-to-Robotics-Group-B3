@@ -189,12 +189,13 @@ Introduction-to-Robotics-Group-B3/Int-Robotics-Tutorial
 
 ## 👥 Team
 
-| Name | GitHub |
-|------|--------|
-| Fiorella Filippi | [@F11503108](https://github.com/F11503108) |
-| Belen Chamorro | [@mariachamorro12](https://github.com/mariachamorro12) |
-| Jennifer Alvarez | [@jenniferalvarez-oss](https://github.com/jenniferalvarez-oss) |
-| Sol Perez | [@Solperezt](https://github.com/Solperezt) |
-| Eliezer Ruiz | [@F11503123-EliezerRuiz](https://github.com/F11503123-EliezerRuiz) |
+| Name | Role | GitHub |
+|------|------|--------|
+| Fiorella Filippi | Epson Robot | [@F11503108](https://github.com/F11503108) |
+| Belen Chamorro | *e.g., Frontend Developer / UI-UX Designer* | [@mariachamorro12](https://github.com/mariachamorro12) |
+| Jennifer Alvarez | Mechanical | [@jenniferalvarez-oss](https://github.com/jenniferalvarez-oss) |
+| Sol Perez | *e.g., QA Engineer / Documentation Lead* | [@Solperezt](https://github.com/Solperezt) |
+| Eliezer Ruiz | GitHub | [@F11503123-EliezerRuiz](https://github.com/F11503123-EliezerRuiz) |
+
 
 ---
