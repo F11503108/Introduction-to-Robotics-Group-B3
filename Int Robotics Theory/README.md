@@ -5,58 +5,270 @@ A dog-inspired quadruped robot designed and simulated in **MATLAB, Simulink, and
 ![Four-leg model](https://github.com/user-attachments/assets/a91a59d1-dca1-45bb-acba-799e1312888d)
 
 ## Table of Contents
+
 - [Overview](#overview)
-- [Objectives](#objectives)
-- [Requirements](#requirements)
+- [Project Objectives](#project-objectives)
+- [Mechanical Design](#mechanical-design)
+- [Mathematical Modeling](#mathematical-modeling)
+- [Gait Coordination](#gait-coordination)
+- [Ground Contact and Sensors](#ground-contact-and-sensors)
+- [Simulation Results](#simulation-results)
+- [Project Files](#project-files)
+- [Software Requirements](#software-requirements)
 - [Run the Simulation](#run-the-simulation)
-- [Current Progress](#current-progress)
-- [Next Steps](#next-steps)
+- [Conclusions](#conclusions)
+- [Future Improvements](#future-improvements)
 - [Gallery](#gallery)
+
+---
 
 ## Overview
 
-We began with a single articulated leg to study how joint motion affects foot position. We then reused that leg as a subsystem and mounted four copies on a rigid body to build a quadruped model.
+This project presents the design, mathematical modeling, and simulation
+of a quadruped robotic dog using MATLAB, Simulink, and Simscape Multibody.
 
-| Feature | Description |
-|---------|-------------|
-| Leg structure | Rigid links connected by joints, with a spherical foot |
-| Motion | Prescribed joint trajectories |
-| Contact | Foot–ground contact on a shared ground surface |
-| Body | Fixed to the world frame during the demonstration |
+The development began with a single articulated robotic leg to study
+the relationship between joint angles, link geometry, and foot position.
 
-## Objectives
+The single-leg mechanism was subsequently replicated into four
+independent subsystems and mounted on a common rigid body.
 
-- [x] Build a reusable robotic leg model in Simscape Multibody
-- [x] Study how joint motion changes the position of the foot
-- [x] Assemble four leg subsystems into a quadruped model
-- [x] Simulate foot–ground contact and observe when a foot touches and leaves the ground
+The final model incorporates coordinated joint trajectories,
+alternating leg motion, spherical foot–ground interaction, and
+sensor-based monitoring of the simulation.
 
-## Requirements
+The main body remains fixed to the World Frame, allowing the study
+of leg kinematics and ground contact independently of body balance
+and translation.
+
+---
+
+## Project Objectives
+
+- [x] Design a reusable articulated robotic leg.
+- [x] Define coordinate frames and rigid transformations.
+- [x] Assemble four leg subsystems into a quadruped model.
+- [x] Develop forward and inverse kinematic equations.
+- [x] Analyze the Jacobian matrix.
+- [x] Calculate mechanical properties and moments of inertia.
+- [x] Generate sinusoidal joint trajectories.
+- [x] Implement alternating diagonal leg coordination.
+- [x] Simulate foot–ground contact.
+- [x] Monitor foot position and contact signals.
+- [x] Compare analytical calculations with simulation results.
+
+---
+
+## Mechanical Design
+
+The mechanical structure consists of a rectangular rigid body,
+four articulated legs, and four spherical feet.
+
+Each leg contains three revolute joints and two rectangular links
+connected through rigid transformations.
+
+| Parameter | Value |
+|-----------|-------|
+| Number of legs | 4 |
+| Revolute joints per leg | 3 |
+| Total joint DOF | 12 |
+| Upper leg length | 0.20 m |
+| Lower leg length | 0.20 m |
+| Link cross-section | 0.03 × 0.03 m |
+| Spherical foot radius | 0.025 m |
+| Body dimensions | 0.36 × 0.26 × 0.06 m |
+| Leg material density | 1000 kg/m³ |
+| Single leg mass | 0.42545 kg |
+| Maximum geometric reach to foot center | 0.40 m |
+
+### Final Mechanical Model
+
+![Quadruped Robot](assets/simulation/model_isometric.webp)
+
+---
+
+## Mathematical Modeling
+
+The theoretical development applies robotics principles to
+describe the mechanical structure and motion of the quadruped.
+
+The mathematical analysis includes:
+
+- Coordinate frames and homogeneous transformations.
+- Forward kinematics.
+- Inverse kinematics.
+- Jacobian matrix and singularity analysis.
+- Mass and moment of inertia calculations.
+- Center of mass analysis.
+- Joint trajectory generation.
+- Dynamic modeling.
+- Ground contact and friction.
+- Analytical and simulation comparison.
+
+### Engineering Calculations
+
+[View Mathematical Modeling and Engineering Calculations](CALCULATIONS.md)
+
+---
+
+## Gait Coordination
+
+The joint motion is generated using prescribed sinusoidal
+trajectories.
+
+The MATLAB Function block `tiempoDelPaso` coordinates the four
+legs through two timing signals with a phase difference of π radians.
+
+| Group | Leg Subsystems | Relative Phase |
+|-------|----------------|----------------|
+| A | PATA and PATA3 | 0° |
+| B | PATA1 and PATA2 | 180° |
+
+The diagonal leg pairs move alternately, producing a
+trot-like motion pattern.
+
+The theoretical motion period is approximately 6.283 seconds,
+with a half-cycle separation of approximately 3.142 seconds
+between both groups.
+
+---
+
+## Ground Contact and Sensors
+
+Each spherical foot interacts with a common ground surface
+through a Spatial Contact Force block.
+
+The contact model incorporates normal stiffness, damping,
+and friction.
+
+| Contact Parameter | Value |
+|-------------------|-------|
+| Normal stiffness | 1,000,000 N/m |
+| Normal damping | 1,000 N·s/m |
+| Static friction coefficient | 0.5 |
+| Dynamic friction coefficient | 0.3 |
+| Critical friction velocity | 0.001 m/s |
+
+The following variables are monitored during the simulation:
+
+- Foot–ground contact indication.
+- Penetration depth.
+- Tangential contact velocity.
+- Vertical foot-center position of PATA.
+
+---
+
+## Simulation Results
+
+The quadruped model was simulated over a time interval of
+10 seconds.
+
+The Scope signals show alternating contact intervals between
+the two diagonal leg groups.
+
+### Contact Timing
+
+| Leg | Group | Approximate Contact Intervals |
+|-----|-------|-------------------------------|
+| PATA | A | Initial contact and 6.2–6.7 s |
+| PATA1 | B | 3.05–3.55 s and 9.3–9.8 s |
+| PATA2 | B | 3.05–3.55 s and 9.3–9.8 s |
+| PATA3 | A | Initial contact and 6.2–6.7 s |
+
+### Analytical and Simulation Comparison
+
+| Parameter | Theoretical | Simulation (approx.) |
+|-----------|-------------|----------------------|
+| Motion period | 6.283 s | 6.3 s |
+| Phase separation | 3.142 s | 3.1 s |
+| Vertical foot excursion | 38.94 mm | 37.5 mm |
+| Geometric overlap / recurring penetration | 1.476 mm | 0.88 mm |
+| Contact duration | 0.639 s | 0.5 s |
+
+The observed results show close agreement in motion period,
+phase separation, and vertical foot displacement.
+
+Differences between the ideal geometric overlap and simulated
+penetration are discussed in the detailed simulation report.
+
+The simulation values are approximate readings from the
+recorded Scope graphs.
+
+### Detailed Results
+
+[View Simulation Results and Analysis](SIMULATION_RESULTS.md)
+
+---
+
+## Project Files
+
+| File | Description |
+|------|-------------|
+| [MATLAB Archives](MATLAB%20Archives/) | Simulation models and execution instructions |
+| [Single-Leg Model](MATLAB%20Archives/Robotic_Dog_Leg.slx) | Initial robotic leg prototype |
+| [Four-Leg Model](MATLAB%20Archives/Robotic_Dog_4Leg.slx) | Final quadruped simulation |
+| [Engineering Calculations](CALCULATIONS.md) | Mathematical development and theoretical analysis |
+| [Simulation Results](SIMULATION_RESULTS.md) | Sensor outputs, graphs, and results |
+| [Videos](Videos/) | Simulation demonstrations |
+| [Simulation Figures](assets/simulation/) | Mechanical model and Scope screenshots |
+
+---
+
+## Software Requirements
 
 - MATLAB
 - Simulink
 - Simscape
 - Simscape Multibody
 
+---
+
 ## Run the Simulation
 
-1. Download [`Robotic_Dog_4Leg.slx`](./Int%20Robotics%20Theory/Robotic_Dog_4Leg.slx).
-2. Open it in MATLAB.
-3. Click **Run** to view the leg motion in 3D.
-4. Open the **contact Scope** to see when the monitored foot touches the ground.
+1. Download [Robotic_Dog_4Leg.slx](MATLAB%20Archives/Robotic_Dog_4Leg.slx).
+2. Open the model in MATLAB.
+3. Verify that the required software packages are installed.
+4. Click **Run** in Simulink.
+5. Observe the coordinated leg motion in Multibody Explorer.
+6. Open the Scope blocks to analyze the contact signals.
+7. Compare the results with the analytical calculations.
 
-## Current Progress
+---
 
-- The quadruped runs in Simscape Multibody with four articulated legs and a fixed body.
-- The legs follow prescribed joint trajectories.
-- A phase offset between the two diagonal pairs produces staggered leg motion, visible in the 3D simulation.
-- The contact Scope for the original leg shows foot–ground contact from approximately **4.8 s to 6.8 s** in the recorded run.
+## Conclusions
 
-**Simulation model:** [`Robotic_Dog_4Leg.slx`](./Int%20Robotics%20Theory/Robotic_Dog_4Leg.slx)
+The project demonstrates the development of a quadruped robotic
+system through mechanical modeling, mathematical analysis,
+and multibody simulation.
 
-## Next Steps
+The results show that prescribed sinusoidal joint trajectories,
+combined with a phase difference between diagonal leg pairs,
+produce coordinated alternating motion.
 
-- [ ] Compare the contact signals from `PATA` and `PATA1` to check whether their ground-contact intervals alternate.
+The contact signals confirm that the two diagonal groups
+interact with the ground at different times.
+
+The analytical calculations provide a theoretical basis for
+understanding the simulated motion and evaluating the
+relationship between joint angles and foot position.
+
+Since the body remains fixed, the simulation demonstrates
+coordinated leg motion and ground contact without establishing
+autonomous locomotion or dynamic stability.
+
+---
+
+## Future Improvements
+
+- Implement a floating-base body model.
+- Introduce closed-loop joint control.
+- Develop inverse-kinematics-based foot trajectory planning.
+- Improve ground contact duration and support coordination.
+- Investigate dynamic stability and center of mass control.
+- Implement autonomous forward locomotion.
+- Evaluate performance on uneven terrain.
+
+---
 
 ## Gallery
 
