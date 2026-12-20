@@ -2,7 +2,10 @@
 
 A dog-inspired quadruped robot designed and simulated in **MATLAB, Simulink, and Simscape Multibody**.
 
-![Four-leg model](https://github.com/user-attachments/assets/a91a59d1-dca1-45bb-acba-799e1312888d)
+<img width="1812" height="886" alt="image" src="https://github.com/user-attachments/assets/3b465e0b-bce8-4575-9ee8-308f6ed5eaf9" />
+<img width="1555" height="555" alt="image" src="https://github.com/user-attachments/assets/7e6dafe6-4a48-40f8-bbf6-fbe55151bbad" />
+
+
 
 ## Table of Contents
 
