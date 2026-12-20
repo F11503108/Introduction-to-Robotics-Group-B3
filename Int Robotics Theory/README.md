@@ -291,6 +291,12 @@ autonomous locomotion or dynamic stability.
 <img width="1555" height="555" alt="image" src="https://github.com/user-attachments/assets/7e6dafe6-4a48-40f8-bbf6-fbe55151bbad" />
 </p>
 <p align="center">
+  <img src="assets/simulation/model_left.webp" width="48%" alt="Left View">
+  <img src="assets/simulation/model_back.webp" width="48%" alt="Back View">
+</p>
+
+### Simulation Demonstration
+<p align="center">
   <img src="https://github.com/user-attachments/assets/a9139229-7077-4635-9fa2-59cc38e90c76" width="70%" alt="Four-leg model, view 3">
 </p>
 <p align="center">
