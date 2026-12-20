@@ -286,10 +286,9 @@ autonomous locomotion or dynamic stability.
 </p>
 
 ### Four-Leg Prototype
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a91a59d1-dca1-45bb-acba-799e1312888d" width="45%" alt="Four-leg model, view 1">
-  <img src="https://github.com/user-attachments/assets/06fb61b6-8b39-41d2-9cfd-f7daf7864c3a" width="45%" alt="Four-leg model, view 2">
+  <img width="1812" height="886" alt="image" src="https://github.com/user-attachments/assets/3b465e0b-bce8-4575-9ee8-308f6ed5eaf9" />
+<img width="1555" height="555" alt="image" src="https://github.com/user-attachments/assets/7e6dafe6-4a48-40f8-bbf6-fbe55151bbad" />
 </p>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a9139229-7077-4635-9fa2-59cc38e90c76" width="70%" alt="Four-leg model, view 3">
