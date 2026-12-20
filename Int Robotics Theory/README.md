@@ -296,9 +296,5 @@ autonomous locomotion or dynamic stability.
 </p>
 
 ### Simulation Demonstration
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/a9139229-7077-4635-9fa2-59cc38e90c76" width="70%" alt="Four-leg model, view 3">
-</p>
-<p align="center">
-  <img src="./Videos/four_leg_simulation.gif" width="80%" alt="Four-leg simulation with staggered diagonal leg motion">
-</p>
+
+[▶ Watch the Final Simulation Video](Videos/FINAL%20SIMULATION%20VIDEO.mp4)
